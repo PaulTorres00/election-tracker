@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:57:44.936680+00:00",
+  "generated_at": "2026-12-01T08:21:39.254846+00:00",
   "races": [
     {
       "id": "sen-oh-2026",
@@ -98,10 +98,10 @@
       "district": null,
       "polling": {
         "averages": {
-          "Josh Turek": 46.6,
-          "Ashley Hinson": 45.5
+          "Josh Turek": 46.8,
+          "Ashley Hinson": 45.0
         },
-        "polls_used": 10,
+        "polls_used": 9,
         "most_recent_poll_date": "2026-11-01",
         "source": "VoteHub (https://votehub.com)"
       },
