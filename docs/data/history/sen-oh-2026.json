@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-10-04T11:36:51.104974+00:00",
-    "polling_averages": {
-      "Sherrod Brown": 44.0,
-      "Jon Husted": 43.0,
-      "Bill Redpath": 4.0,
-      "Greg Levy": 2.0
-    },
-    "kalshi_leading_pct": 62.0
-  },
-  {
     "timestamp": "2026-10-04T16:15:15.153238+00:00",
     "polling_averages": {
       "Sherrod Brown": 44.0,
@@ -1543,6 +1533,14 @@
   },
   {
     "timestamp": "2026-12-01T08:21:39.254846+00:00",
+    "polling_averages": {
+      "Sherrod Brown": 48.2,
+      "Jon Husted": 44.1
+    },
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-02T09:54:06.116184+00:00",
     "polling_averages": {
       "Sherrod Brown": 48.2,
       "Jon Husted": 44.1
