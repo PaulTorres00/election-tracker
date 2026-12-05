@@ -1,17 +1,5 @@
 [
   {
-    "timestamp": "2026-10-05T13:13:07.989262+00:00",
-    "polling_averages": {
-      "Abdul El-Sayed": 46.7,
-      "Mike Rogers": 43.1,
-      "Lydia Christensen": 1.1,
-      "Tim Long": 0.5,
-      "Douglas P. Marsh": 0.7,
-      "Walter P. Kristy": 0.3
-    },
-    "kalshi_leading_pct": 93.0
-  },
-  {
     "timestamp": "2026-10-05T23:32:47.167544+00:00",
     "polling_averages": {
       "Abdul El-Sayed": 46.7,
@@ -1593,6 +1581,14 @@
   },
   {
     "timestamp": "2026-12-04T20:10:01.733047+00:00",
+    "polling_averages": {
+      "Abdul El-Sayed": 49.4,
+      "Mike Rogers": 45.0
+    },
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-05T05:30:28.987721+00:00",
     "polling_averages": {
       "Abdul El-Sayed": 49.4,
       "Mike Rogers": 45.0
