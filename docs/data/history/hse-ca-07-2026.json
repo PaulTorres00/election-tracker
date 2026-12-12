@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-10-10T03:42:06.918171+00:00",
-    "polling_averages": {},
-    "kalshi_leading_pct": 56.0
-  },
-  {
     "timestamp": "2026-10-10T11:41:27.082733+00:00",
     "polling_averages": {},
     "kalshi_leading_pct": 58.0
@@ -896,6 +891,11 @@
   },
   {
     "timestamp": "2026-12-11T13:03:48.128155+00:00",
+    "polling_averages": {},
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-12T09:01:20.489395+00:00",
     "polling_averages": {},
     "kalshi_leading_pct": null
   }
