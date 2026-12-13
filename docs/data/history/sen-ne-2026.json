@@ -1,13 +1,5 @@
 [
   {
-    "timestamp": "2026-10-10T16:43:08.336318+00:00",
-    "polling_averages": {
-      "Pete Ricketts": 46.0,
-      "Dan Osborn": 47.0
-    },
-    "kalshi_leading_pct": 72.0
-  },
-  {
     "timestamp": "2026-10-10T20:58:24.017917+00:00",
     "polling_averages": {
       "Pete Ricketts": 46.0,
@@ -1665,6 +1657,16 @@
   },
   {
     "timestamp": "2026-12-13T03:39:40.039438+00:00",
+    "polling_averages": {
+      "Pete Ricketts": 47.0,
+      "Dan Osborn": 46.0,
+      "Robin Richards": 2.0,
+      "Chuck Conboy": 1.0
+    },
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-13T20:42:47.636252+00:00",
     "polling_averages": {
       "Pete Ricketts": 47.0,
       "Dan Osborn": 46.0,
