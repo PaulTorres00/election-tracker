@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:29:38.446435+00:00",
+  "generated_at": "2026-12-18T11:50:25.379828+00:00",
   "races": [
     {
       "id": "sen-oh-2026",
@@ -8,12 +8,9 @@
       "state": "Ohio",
       "district": null,
       "polling": {
-        "averages": {
-          "Sherrod Brown": 48.2,
-          "Jon Husted": 44.1
-        },
-        "polls_used": 10,
-        "most_recent_poll_date": "2026-11-01",
+        "averages": {},
+        "polls_used": 0,
+        "most_recent_poll_date": null,
         "source": "VoteHub (https://votehub.com)"
       },
       "kalshi": null,
@@ -41,12 +38,9 @@
       "state": "Michigan",
       "district": null,
       "polling": {
-        "averages": {
-          "Abdul El-Sayed": 49.4,
-          "Mike Rogers": 45.0
-        },
-        "polls_used": 10,
-        "most_recent_poll_date": "2026-11-01",
+        "averages": {},
+        "polls_used": 0,
+        "most_recent_poll_date": null,
         "source": "VoteHub (https://votehub.com)"
       },
       "kalshi": null,
@@ -59,12 +53,9 @@
       "state": "Maine",
       "district": null,
       "polling": {
-        "averages": {
-          "Troy Jackson": 50.3,
-          "Susan Collins": 46.0
-        },
-        "polls_used": 10,
-        "most_recent_poll_date": "2026-11-01",
+        "averages": {},
+        "polls_used": 0,
+        "most_recent_poll_date": null,
         "source": "VoteHub (https://votehub.com)"
       },
       "kalshi": null,
@@ -77,14 +68,9 @@
       "state": "Nebraska",
       "district": null,
       "polling": {
-        "averages": {
-          "Pete Ricketts": 47.0,
-          "Dan Osborn": 46.0,
-          "Robin Richards": 2.0,
-          "Chuck Conboy": 1.0
-        },
-        "polls_used": 1,
-        "most_recent_poll_date": "2026-10-23",
+        "averages": {},
+        "polls_used": 0,
+        "most_recent_poll_date": null,
         "source": "VoteHub (https://votehub.com)"
       },
       "kalshi": null,
@@ -97,12 +83,9 @@
       "state": "Iowa",
       "district": null,
       "polling": {
-        "averages": {
-          "Josh Turek": 47.1,
-          "Ashley Hinson": 45.6
-        },
-        "polls_used": 7,
-        "most_recent_poll_date": "2026-11-01",
+        "averages": {},
+        "polls_used": 0,
+        "most_recent_poll_date": null,
         "source": "VoteHub (https://votehub.com)"
       },
       "kalshi": null,
