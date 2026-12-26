@@ -1,13 +1,5 @@
 [
   {
-    "timestamp": "2026-10-20T16:07:33.450220+00:00",
-    "polling_averages": {
-      "Ashley Hinson": 45.4,
-      "Josh Turek": 45.9
-    },
-    "kalshi_leading_pct": 57.0
-  },
-  {
     "timestamp": "2026-10-20T21:05:17.925131+00:00",
     "polling_averages": {
       "Ashley Hinson": 46.9,
@@ -1390,6 +1382,11 @@
   },
   {
     "timestamp": "2026-12-25T22:21:17.090345+00:00",
+    "polling_averages": {},
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-26T04:01:20.576567+00:00",
     "polling_averages": {},
     "kalshi_leading_pct": null
   }
