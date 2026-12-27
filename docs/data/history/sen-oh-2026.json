@@ -1,13 +1,5 @@
 [
   {
-    "timestamp": "2026-10-21T16:23:49.292847+00:00",
-    "polling_averages": {
-      "Sherrod Brown": 48.0,
-      "Jon Husted": 43.9
-    },
-    "kalshi_leading_pct": 64.0
-  },
-  {
     "timestamp": "2026-10-21T21:05:15.114247+00:00",
     "polling_averages": {
       "Sherrod Brown": 48.0,
@@ -1396,6 +1388,11 @@
   },
   {
     "timestamp": "2026-12-27T03:44:40.346903+00:00",
+    "polling_averages": {},
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-27T12:27:19.441556+00:00",
     "polling_averages": {},
     "kalshi_leading_pct": null
   }
