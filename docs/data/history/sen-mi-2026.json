@@ -1,13 +1,5 @@
 [
   {
-    "timestamp": "2026-10-21T21:05:15.114247+00:00",
-    "polling_averages": {
-      "Abdul El-Sayed": 48.0,
-      "Mike Rogers": 45.7
-    },
-    "kalshi_leading_pct": 68.0
-  },
-  {
     "timestamp": "2026-10-22T02:45:08.867998+00:00",
     "polling_averages": {
       "Abdul El-Sayed": 48.0,
@@ -1355,6 +1347,11 @@
   },
   {
     "timestamp": "2026-12-27T12:27:19.441556+00:00",
+    "polling_averages": {},
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-27T21:45:12.555949+00:00",
     "polling_averages": {},
     "kalshi_leading_pct": null
   }
