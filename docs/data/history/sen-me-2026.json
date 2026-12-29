@@ -1,13 +1,5 @@
 [
   {
-    "timestamp": "2026-10-23T02:49:12.459729+00:00",
-    "polling_averages": {
-      "Troy Jackson": 48.9,
-      "Susan Collins": 46.8
-    },
-    "kalshi_leading_pct": 65.0
-  },
-  {
     "timestamp": "2026-10-23T10:49:12.537611+00:00",
     "polling_averages": {
       "Troy Jackson": 48.9,
@@ -1328,6 +1320,11 @@
   },
   {
     "timestamp": "2026-12-29T14:20:27.112271+00:00",
+    "polling_averages": {},
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-29T22:57:55.171198+00:00",
     "polling_averages": {},
     "kalshi_leading_pct": null
   }
