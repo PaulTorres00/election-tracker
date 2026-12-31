@@ -1,13 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T15:09:46.319071+00:00",
-    "polling_averages": {
-      "Pete Ricketts": 48.3,
-      "Dan Osborn": 46.7
-    },
-    "kalshi_leading_pct": 76.0
-  },
-  {
     "timestamp": "2026-10-24T20:02:15.059324+00:00",
     "polling_averages": {
       "Pete Ricketts": 48.3,
@@ -1564,6 +1556,11 @@
   },
   {
     "timestamp": "2026-12-31T13:44:21.643288+00:00",
+    "polling_averages": {},
+    "kalshi_leading_pct": null
+  },
+  {
+    "timestamp": "2026-12-31T23:00:15.199097+00:00",
     "polling_averages": {},
     "kalshi_leading_pct": null
   }
